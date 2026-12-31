@@ -1,5 +1,4 @@
 # By $hubh@m
-run Main.java
-java Main.java
-or
-convert jar file
+run Main.java 
+& 
+convert jar file 
